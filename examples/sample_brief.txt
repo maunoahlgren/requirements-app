@@ -1,0 +1,18 @@
+Create an internal web tool for product managers and analysts.
+
+The tool should:
+- accept a rough idea, meeting transcript, or customer request
+- produce a structured requirements document with scope, goals, non-goals, assumptions, risks, and acceptance criteria
+- propose a set of Jira issues for delivery teams
+- let a human review the draft before syncing to Jira
+
+Constraints:
+- enterprise users
+- secure handling of internal product information
+- easy export into Jira Cloud
+
+Success criteria:
+- reduce time spent writing requirements
+- improve consistency of requirement quality
+- make delivery tickets easier for engineering teams to consume
+

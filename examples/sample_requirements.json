@@ -1,0 +1,71 @@
+{
+  "title": "Requirements Copilot for Jira",
+  "summary": "Draft structured requirements from rough inputs and sync work items into Jira.",
+  "business_goal": "Reduce time spent writing requirements while improving consistency.",
+  "users": [
+    "Product Managers",
+    "Business Analysts",
+    "Engineering Leads"
+  ],
+  "scope": [
+    "Generate structured requirement drafts from free-form input",
+    "Support a human review step before Jira sync",
+    "Create Jira issues from approved requirements"
+  ],
+  "non_goals": [
+    "Replacing Jira as the source of record",
+    "Automating engineering estimation"
+  ],
+  "assumptions": [
+    "The organization uses Jira Cloud",
+    "Users can provide enough context for AI drafting"
+  ],
+  "risks": [
+    "Vague input may produce weak requirements",
+    "Teams may need custom issue mappings"
+  ],
+  "acceptance_criteria": [
+    "A user can submit a short brief and receive a structured requirement draft",
+    "A user can review the generated issue plan before Jira sync",
+    "The tool can create issues in a configured Jira project"
+  ],
+  "issues": [
+    {
+      "summary": "Build AI requirement drafting flow",
+      "description": "Create the backend flow that turns a rough brief into a structured requirements document.",
+      "issue_type": "Story",
+      "labels": [
+        "requirements-copilot"
+      ],
+      "acceptance_criteria": [
+        "The tool returns structured requirement JSON",
+        "The document includes scope, risks, and acceptance criteria"
+      ]
+    },
+    {
+      "summary": "Add human review before Jira sync",
+      "description": "Introduce a review step so a product owner can edit and approve the generated requirements and issues.",
+      "issue_type": "Story",
+      "labels": [
+        "requirements-copilot"
+      ],
+      "acceptance_criteria": [
+        "A reviewer can inspect the generated requirement draft",
+        "Only approved drafts can be synced to Jira"
+      ]
+    },
+    {
+      "summary": "Create Jira sync integration",
+      "description": "Map approved requirement issues into Jira issue payloads and create them through the Jira REST API.",
+      "issue_type": "Story",
+      "labels": [
+        "requirements-copilot",
+        "jira"
+      ],
+      "acceptance_criteria": [
+        "Dry-run mode prints Jira payloads without creating issues",
+        "Apply mode creates issues in the configured Jira project"
+      ]
+    }
+  ]
+}
